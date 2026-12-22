@@ -43,4 +43,4 @@ WebGL2 と、浮動小数テクスチャへの描画に対応したブラウザ�
 
 ## 同梱フォント
 
-Zen Old Mincho のサブセットを `index.html` に埋め込んでいます。ライセンスは [SIL Open Font License 1.1](OFL.txt) です。
+Zen Old Mincho のサブセットを `index.html` に埋め込んでいます。このフォントのライセンスは [SIL Open Font License 1.1](licenses/ZenOldMincho-OFL.txt) です。作品本体には適用されません。
